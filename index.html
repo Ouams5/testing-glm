@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Into the Abyss — A Journey to the Deep Ocean</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <nav class="nav">
+    <div class="nav-logo">🌊 INTO THE ABYSS</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Surface</a></li>
+      <li><a href="#zones">Zones</a></li>
+      <li><a href="#facts">Cube</a></li>
+      <li><a href="#gallery">Creatures</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="hero">
+    <div class="hero-inner reveal">
+      <p class="hero-kicker">A journey downward</p>
+      <h1 class="hero-title">
+        <span class="line"><span>Into the</span></span>
+        <span class="line"><span class="accent">Abyss</span></span>
+      </h1>
+      <p class="hero-sub">
+        Less than 5% of the ocean has been explored. Below 200 meters, sunlight dies.
+        Below 1,000 meters, the only light is made by living things. Scroll down —
+        it only gets darker.
+      </p>
+      <a class="hero-cta" href="#zones">Begin the descent ↓</a>
+    </div>
+    <div class="depth-meter" aria-hidden="true">
+      <span>0 m</span>
+      <div class="depth-track"><div class="depth-fill" id="depthFill"></div></div>
+      <span>11,000 m</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="zones">
+      <h2 class="section-title reveal">The Five Zones</h2>
+      <p class="section-sub reveal">Every layer of the ocean is a different planet.</p>
+
+      <div class="cards">
+        <article class="tilt-card reveal" style="--glow:#2f9bd6">
+          <div class="card-face">
+            <div class="card-icon">☀️</div>
+            <h3>Epipelagic</h3>
+            <p class="depth-range">0 – 200 m</p>
+            <p>The sunlight zone. All photosynthesis happens here, and so do most
+            waves, coral reefs, and about 90% of ocean life you've ever seen.</p>
+          </div>
+        </article>
+
+        <article class="tilt-card reveal" style="--glow:#1f6fa8">
+          <div class="card-face">
+            <div class="card-icon">🌫️</div>
+            <h3>Mesopelagic</h3>
+            <p class="depth-range">200 – 1,000 m</p>
+            <p>The twilight zone. Light fades to a deep blue haze. Animals here run
+            the largest migration on Earth — upward, every single night.</p>
+          </div>
+        </article>
+
+        <article class="tilt-card reveal" style="--glow:#144a75">
+          <div class="card-face">
+            <div class="card-icon">🕯️</div>
+            <h3>Bathypelagic</h3>
+            <p class="depth-range">1,000 – 4,000 m</p>
+            <p>The midnight zone. No sunlight reaches this deep. The water is a
+            constant 4 °C, and most creatures make their own light: bioluminescence.</p>
+          </div>
+        </article>
+
+        <article class="tilt-card reveal" style="--glow:#0d3350">
+          <div class="card-face">
+            <div class="card-icon">🌑</div>
+            <h3>Abyssopelagic</h3>
+            <p class="depth-range">4,000 – 6,000 m</p>
+            <p>The abyss. Near-freezing water, crushing pressure, and endless
+            plains of ooze. "Abyssal" literally comes from the Greek word for
+            bottomless.</p>
+          </div>
+        </article>
+
+        <article class="tilt-card reveal" style="--glow:#081f33">
+          <div class="card-face">
+            <div class="card-icon">🏔️</div>
+            <h3>Hadalpelagic</h3>
+            <p class="depth-range">6,000 – 11,000 m</p>
+            <p>The hadal zone, named after Hades, god of the underworld. It exists
+            only in deep trenches. More people have walked on the Moon than have
+            reached the Challenger Deep.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section cube-section" id="facts">
+      <h2 class="section-title reveal">Spin the Cube of Facts</h2>
+      <p class="section-sub reveal">Drag it, or let it rotate on its own.</p>
+      <div class="cube-scene reveal">
+        <div class="cube" id="cube">
+          <div class="cube-face front"><span>🌊 71% of Earth's surface is ocean</span></div>
+          <div class="cube-face back"><span>🫁 The ocean makes ~50% of our oxygen</span></div>
+          <div class="cube-face right"><span>🐋 A blue whale's heart weighs ~180 kg</span></div>
+          <div class="cube-face left"><span>🎣 The anglerfish lure is a glowing colony of bacteria</span></div>
+          <div class="cube-face top"><span>🌡️ Deep water stays at a steady 4 °C</span></div>
+          <div class="cube-face bottom"><span>🚀 Pressure at the Challenger Deep ≈ 1,000 bar</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <h2 class="section-title reveal">Creatures of the Dark</h2>
+      <p class="section-sub reveal">No Photoshop monsters needed — reality is enough.</p>
+
+      <div class="gallery">
+        <div class="creature reveal">
+          <div class="creature-emoji">🎣</div>
+          <h3>Anglerfish</h3>
+          <p>Grows a glowing lure on its head. The males fuse permanently to the
+          females and become little more than a supply of sperm.</p>
+        </div>
+        <div class="creature reveal">
+          <div class="creature-emoji">🪼</div>
+          <h3>Atolla Jellyfish</h3>
+          <p>When attacked, it fires a spinning blue "alarm light" ring — a burglar
+          alarm that attracts bigger predators to eat its attacker.</p>
+        </div>
+        <div class="creature reveal">
+          <div class="creature-emoji">🦑</div>
+          <h3>Giant Squid</h3>
+          <p>Up to 13 m long, with eyes the size of dinner plates — the largest in
+          the animal kingdom, built to catch the faintest glimmer.</p>
+        </div>
+        <div class="creature reveal">
+          <div class="creature-emoji">🦐</div>
+          <h3>Amphipods</h3>
+          <p>Shrimp-like scavengers found at the very bottom of every trench.
+          They were there long before us, and will be there long after.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section finale">
+      <h2 class="section-title reveal">The deepest place ever reached by a human is closer to the bottom of this page than we are to understanding the ocean.</h2>
+      <p class="section-sub reveal">We've mapped Mars in higher resolution than our own seafloor. The abyss is still waiting.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with HTML, CSS & a little bit of JavaScript · No frameworks, no libraries, just depth.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
